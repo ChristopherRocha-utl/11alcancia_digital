@@ -1,0 +1,93 @@
+body {
+h2 {
+margin-top: 30px;
+font-size: 18px;
+color: #2a4a6f;
+margin-bottom: 10px;
+}
+
+
+.money-buttons {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+justify-content: center;
+margin-bottom: 25px;
+}
+
+
+.money-btn {
+width: 90px;
+padding: 14px 0;
+background: #f1f5fa;
+border: 1px solid #cdd7e5;
+border-radius: 12px;
+font-size: 16px;
+cursor: pointer;
+transition: 0.25s;
+}
+
+
+.money-btn:hover {
+background: #4a90e2;
+color: white;
+transform: translateY(-3px);
+box-shadow: 0 4px 10px rgba(74, 144, 226, 0.4);
+}
+
+
+input[type="number"] {
+width: 100%;
+padding: 12px;
+border: 1px solid #cdd7e5;
+border-radius: 12px;
+font-size: 16px;
+margin-bottom: 12px;
+background: #f7f9fc;
+}
+
+
+#btnRetirar {
+width: 100%;
+padding: 14px;
+border: none;
+background: #3574b8;
+color: white;
+border-radius: 12px;
+font-size: 17px;
+cursor: pointer;
+transition: 0.25s;
+}
+
+
+#btnRetirar:hover {
+background: #286092;
+transform: translateY(-3px);
+box-shadow: 0 4px 10px rgba(40, 96, 146, 0.4);
+}
+
+
+#saldo {
+font-weight: bold;
+font-size: 24px;
+text-align: center;
+padding: 15px;
+background: #f1f5fa;
+border-radius: 15px;
+border: 1px solid #cdd7e5;
+margin-top: 20px;
+}
+
+
+#historial {
+margin-top: 20px;
+background: #f7f9fc;
+padding: 15px;
+min-height: 150px;
+border-radius: 15px;
+border: 1px solid #cdd7e5;
+overflow-y: auto;
+font-size: 15px;
+line-height: 1.5;
+}
+}
